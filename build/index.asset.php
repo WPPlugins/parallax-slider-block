@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('react', 'react-dom', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-i18n', 'wp-polyfill'), 'version' => 'dde7011cdc58ad6bc01fa69bec8c9369');
+<?php return array('dependencies' => array('wp-polyfill'), 'version' => 'b8e6112166e2f5c1a3ad81d501c8b29f');
